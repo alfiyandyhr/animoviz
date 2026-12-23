@@ -47,10 +47,9 @@ def recommendation_data():
     return send_from_directory(PROJECT_ROOT / "data", Path(request.path).name)
 
 
-@app.get("/assets/AniMoViz_project_video.mp4")
 @app.get("/assets/tmdb-logo.svg")
 @app.get("/assets/anilist-logo.png")
-def published_asset():
+def attribution_logo():
     return send_from_directory(PROJECT_ROOT / "assets", Path(request.path).name)
 
 
