@@ -16,8 +16,9 @@ data/anilist_story_cache.json
 .env.local
 data/semantic_similarity/output/
 
-# Keep local asset documents out of version control and include the README screenshots.
+# Track only the listed project assets.
 /assets/*
+!/assets/AniMoViz_project_video.mp4
 !/assets/anilist-logo.png
 !/assets/tmdb-logo.svg
 !/assets/analysis_dark.png
