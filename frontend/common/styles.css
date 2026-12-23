@@ -985,11 +985,10 @@ body { background: var(--bg); }
 .chapter-head h1, .chapter-head h2 { margin: 0; font-size: 1.3rem; }
 .project-video { margin-bottom: 12px; scroll-margin-top: 64px; }
 .project-video > summary { padding: 8px 0; cursor: pointer; font: 600 .85rem "Inter", sans-serif; }
-.project-video iframe {
+.project-video video {
   display: block;
   width: min(100%, 640px);
   aspect-ratio: 16 / 9;
-  min-height: 200px;
   border: 1px solid var(--border);
   border-radius: 10px;
 }
