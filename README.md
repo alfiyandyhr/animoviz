@@ -6,7 +6,7 @@ AniMoViz lets you explore story similarities between 1,000 AniList anime and 1,0
 
 ## Project materials
 
-[![Watch the AniMoViz project overview on YouTube](https://i.ytimg.com/vi/fPpPV9vcKqc/hqdefault.jpg)](https://youtu.be/fPpPV9vcKqc)
+[![Watch the AniMoViz project overview on YouTube](assets/AniMoViz.gif)](https://youtu.be/fPpPV9vcKqc)
 
 - Read the [project overview (PDF)](assets/project_overview.pdf) for an introduction to AniMoViz.
 - Download the [project presentation (PowerPoint)](assets/presentation.pptx).
